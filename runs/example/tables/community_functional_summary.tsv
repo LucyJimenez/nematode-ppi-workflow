@@ -1,4 +1,4 @@
 Community_ID	Nodes	Internal_edges	Annotated_network_genes	Significant_GO_BP_terms	Top1_GO_ID	Top1_GO_BP_term	Top1_FDR	Top1_gene_ratio	Top2_GO_ID	Top2_GO_BP_term	Top2_FDR	Top2_gene_ratio	Top3_GO_ID	Top3_GO_BP_term	Top3_FDR	Top3_gene_ratio
-0	6	9	6	0
-1	3	3	3	0
-2	3	2	3	0
+0	6	9	6	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1	3	3	3	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+2	3	2	3	0	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA

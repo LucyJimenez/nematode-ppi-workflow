@@ -107,14 +107,14 @@ def main() -> None:
         }
         for index in range(3):
             term = best[index] if index < len(best) else {}
-            record[f"Top{index + 1}_GO_ID"] = term.get("GO_ID", "")
-            record[f"Top{index + 1}_GO_BP_term"] = term.get("GO_term", "")
-            record[f"Top{index + 1}_FDR"] = term.get("FDR_BH_within_community", "")
-            record[f"Top{index + 1}_gene_ratio"] = term.get("Gene_ratio", "")
+            record[f"Top{index + 1}_GO_ID"] = term.get("GO_ID", pd.NA)
+            record[f"Top{index + 1}_GO_BP_term"] = term.get("GO_term", pd.NA)
+            record[f"Top{index + 1}_FDR"] = term.get("FDR_BH_within_community", pd.NA)
+            record[f"Top{index + 1}_gene_ratio"] = term.get("Gene_ratio", pd.NA)
         rows_summary.append(record)
     community = pd.DataFrame(rows_summary)
-    community.to_csv(tables / "community_functional_summary.csv", index=False)
-    community.to_csv(tables / "community_functional_summary.tsv", sep="\t", index=False)
+    community.to_csv(tables / "community_functional_summary.csv", index=False, na_rep="NA")
+    community.to_csv(tables / "community_functional_summary.tsv", sep="\t", index=False, na_rep="NA")
 
     lines = [
         "# Community functional summary",
@@ -128,7 +128,7 @@ def main() -> None:
         terms = [
             getattr(row, f"Top{index}_GO_BP_term")
             for index in range(1, 4)
-            if getattr(row, f"Top{index}_GO_BP_term")
+            if pd.notna(getattr(row, f"Top{index}_GO_BP_term"))
         ]
         lines.append(
             f"| {row.Community_ID} | {row.Nodes} | {row.Annotated_network_genes} | {row.Significant_GO_BP_terms} | {'; '.join(terms) or '-'} |"

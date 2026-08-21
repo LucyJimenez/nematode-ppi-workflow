@@ -1,0 +1,16 @@
+format-version: 1.4
+
+[Term]
+id: GO:9000001
+name: example process alpha
+namespace: biological_process
+
+[Term]
+id: GO:9000002
+name: example process beta
+namespace: biological_process
+
+[Term]
+id: GO:9000003
+name: example process gamma
+namespace: biological_process

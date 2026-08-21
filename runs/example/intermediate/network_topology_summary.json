@@ -1,0 +1,12 @@
+{
+  "average_clustering": 0.3305555555555556,
+  "average_degree": 3.1666666666666665,
+  "average_shortest_path_length": 2.0757575757575757,
+  "connected": true,
+  "density": 0.2878787878787879,
+  "diameter": 4,
+  "edges": 19,
+  "nodes": 12,
+  "pagerank_alpha": 0.85,
+  "transitivity": 0.30612244897959184
+}

@@ -1,0 +1,7 @@
+Input_OG_index	Orthogroup_ID	Entry	WBGeneID	Gene Names	GeneID	Input_OG_ID	Input_unit_assumption	Recovered_orthogroup_ID	In_selected_physical_records	In_selected_genetic_records	In_selected_records	In_primary_mixed_LCC	In_physical_only_LCC	Retention_class
+1	OGEX001	EXA001	WBGeneEX001	CAND_A	1001	OGEX001	explicit upstream orthogroup identifier supplied	OGEX001	True	False	True	True	True	retained_in_primary_mixed_LCC
+2	OGEX002	EXA002	WBGeneEX002	CAND_B	1002	OGEX002	explicit upstream orthogroup identifier supplied	OGEX002	True	False	True	True	True	retained_in_primary_mixed_LCC
+3	OGEX003	EXA003	WBGeneEX003	CAND_C	1003	OGEX003	explicit upstream orthogroup identifier supplied	OGEX003	True	False	True	True	True	retained_in_primary_mixed_LCC
+4	OGEX004	EXA004	WBGeneEX004	CAND_D	1004	OGEX004	explicit upstream orthogroup identifier supplied	OGEX004	True	True	True	True	True	retained_in_primary_mixed_LCC
+5	OGEX005	EXA005	WBGeneEX005	CAND_E	1005	OGEX005	explicit upstream orthogroup identifier supplied	OGEX005	True	True	True	True	True	retained_in_primary_mixed_LCC
+6	OGEX006	EXA006	WBGeneEX006	CAND_F	1006	OGEX006	explicit upstream orthogroup identifier supplied	OGEX006	True	False	True	True	True	retained_in_primary_mixed_LCC

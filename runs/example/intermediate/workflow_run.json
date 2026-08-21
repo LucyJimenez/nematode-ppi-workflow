@@ -1,0 +1,12 @@
+{
+  "config": "config/example.json",
+  "input_sha256": {
+    "biogrid": "1f62b9061672b2469bdac27a53802f27b06f1c52f8008241b741f470933683d9",
+    "biological_evidence": "48fb521121109508d8ea7c5c1261dd3c77b2ff94009e27e8177aa7404fa5da94",
+    "candidate_map": "e8b70cfa323339282f2dae754322a3a5922624f022aed4ed5c544dfded29bfcb",
+    "go_gaf": "f8bcc1189790786e409c0e97a45f4b13a5bb3bbde7c78759cdad43a0754b36e9",
+    "go_obo": "603aad928540361f8949798d454baaaa604d928a22bc3994093dd09e11925285",
+    "orthogroup_map": "b79d8ec085e9b8844dea7c7c10dc4c8d6072d54c709c9cbab0286fa374585ade"
+  },
+  "output_dir": "runs/example"
+}

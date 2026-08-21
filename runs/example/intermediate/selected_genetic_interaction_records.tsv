@@ -1,0 +1,2 @@
+Gene_Symbol_A	Gene_Symbol_B	UniProt_A	UniProt_B	Entrez_A	Entrez_B	Interaction_ID	Experimental_System	Experimental_System_Type	Publication_Source	Throughput	Author	Source Database
+CAND_D	CAND_E	EXA004	EXA005	1004	1005	20	Synthetic Lethality	genetic	PUBMED:20	Low Throughput	Example et al.	BioGRID

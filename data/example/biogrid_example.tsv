@@ -1,0 +1,22 @@
+#BioGRID Interaction ID	Entrez Gene Interactor A	Entrez Gene Interactor B	Official Symbol Interactor A	Official Symbol Interactor B	Experimental System	Experimental System Type	Author	Publication Source	Throughput	Source Database	SWISS-PROT Accessions Interactor A	SWISS-PROT Accessions Interactor B	TREMBL Accessions Interactor A	TREMBL Accessions Interactor B
+1	1001	2001	CAND_A	PARTNER_1	Affinity Capture-MS	physical	Example et al.	PUBMED:1	High Throughput	BioGRID	EXA001	EXP001	-	-
+2	1001	2001	CAND_A	PARTNER_1	Two-hybrid	physical	Example et al.	PUBMED:2	Low Throughput	BioGRID	EXA001	EXP001	-	-
+3	1001	2002	CAND_A	PARTNER_2	Affinity Capture-MS	physical	Example et al.	PUBMED:3	High Throughput	BioGRID	EXA001	EXP002	-	-
+4	1001	2003	CAND_A	PARTNER_3	Two-hybrid	physical	Example et al.	PUBMED:4	Low Throughput	BioGRID	EXA001	EXP003	-	-
+5	1001	2004	CAND_A	PARTNER_4	Affinity Capture-Western	physical	Example et al.	PUBMED:5	Low Throughput	BioGRID	EXA001	EXP004	-	-
+6	1001	2005	CAND_A	PARTNER_5	Two-hybrid	physical	Example et al.	PUBMED:6	Low Throughput	BioGRID	EXA001	EXP005	-	-
+7	1001	1002	CAND_A	CAND_B	Affinity Capture-MS	physical	Example et al.	PUBMED:7	High Throughput	BioGRID	EXA001	EXA002	-	-
+8	1002	2002	CAND_B	PARTNER_2	Two-hybrid	physical	Example et al.	PUBMED:8	Low Throughput	BioGRID	EXA002	EXP002	-	-
+9	1002	2003	CAND_B	PARTNER_3	Affinity Capture-MS	physical	Example et al.	PUBMED:9	High Throughput	BioGRID	EXA002	EXP003	-	-
+10	1003	2003	CAND_C	PARTNER_3	Two-hybrid	physical	Example et al.	PUBMED:10	Low Throughput	BioGRID	EXA003	EXP003	-	-
+11	1003	2004	CAND_C	PARTNER_4	Affinity Capture-MS	physical	Example et al.	PUBMED:11	High Throughput	BioGRID	EXA003	EXP004	-	-
+12	1004	2004	CAND_D	PARTNER_4	Two-hybrid	physical	Example et al.	PUBMED:12	Low Throughput	BioGRID	EXA004	EXP004	-	-
+13	1004	2005	CAND_D	PARTNER_5	Affinity Capture-MS	physical	Example et al.	PUBMED:13	High Throughput	BioGRID	EXA004	EXP005	-	-
+14	1005	2005	CAND_E	PARTNER_5	Two-hybrid	physical	Example et al.	PUBMED:14	Low Throughput	BioGRID	EXA005	EXP005	-	-
+15	1005	2006	CAND_E	PARTNER_6	Affinity Capture-MS	physical	Example et al.	PUBMED:15	High Throughput	BioGRID	EXA005	EXP006	-	-
+16	1006	2006	CAND_F	PARTNER_6	Two-hybrid	physical	Example et al.	PUBMED:16	Low Throughput	BioGRID	EXA006	EXP006	-	-
+17	1006	2001	CAND_F	PARTNER_1	Affinity Capture-MS	physical	Example et al.	PUBMED:17	High Throughput	BioGRID	EXA006	EXP001	-	-
+18	1002	1003	CAND_B	CAND_C	Two-hybrid	physical	Example et al.	PUBMED:18	Low Throughput	BioGRID	EXA002	EXA003	-	-
+19	1003	1004	CAND_C	CAND_D	Affinity Capture-MS	physical	Example et al.	PUBMED:19	High Throughput	BioGRID	EXA003	EXA004	-	-
+20	1004	1005	CAND_D	CAND_E	Synthetic Lethality	genetic	Example et al.	PUBMED:20	Low Throughput	BioGRID	EXA004	EXA005	-	-
+21	1001	1001	CAND_A	CAND_A	Two-hybrid	physical	Example et al.	PUBMED:21	Low Throughput	BioGRID	EXA001	EXA001	-	-

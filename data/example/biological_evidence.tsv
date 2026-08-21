@@ -1,0 +1,7 @@
+Gene_Symbol	WBGeneID	Observed_lethal_support	Nematode_species_count_excluding_reference	C_elegans_paralog_count	Human_evidence_detected	Independent_functional_validation	Evidence_sources
+CAND_A	WBGeneEX001	true	12	0	false	true	EXAMPLE:curated-record-1
+CAND_B	WBGeneEX002	true	11	0	true	false	EXAMPLE:curated-record-2
+CAND_C	WBGeneEX003	false	9	1	false	false	EXAMPLE:curated-record-3
+CAND_D	WBGeneEX004	true	15	0	false	false	EXAMPLE:curated-record-4
+CAND_E	WBGeneEX005	false	8	1	true	false	EXAMPLE:curated-record-5
+CAND_F	WBGeneEX006	false	7	0	false	false	EXAMPLE:curated-record-6

@@ -1,0 +1,3 @@
+Network	Nodes	Edges	Consensus_communities	Consensus_modularity	ARI_vs_mixed_on_shared_nodes
+mixed_physical_and_genetic	12	19	3	0.30747922437673125	1.0
+physical_only	12	18	3	0.3225308641975308	0.3550488599348534

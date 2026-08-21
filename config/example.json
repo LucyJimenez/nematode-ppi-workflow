@@ -1,0 +1,34 @@
+{
+  "inputs": {
+    "candidate_map": "data/example/candidate_map.tsv",
+    "orthogroup_map": "data/example/orthogroup_representatives.csv",
+    "biogrid": "data/example/biogrid_example.tsv",
+    "go_gaf": "data/example/go_example.gaf",
+    "go_obo": "data/example/go_example.obo",
+    "biological_evidence": "data/example/biological_evidence.tsv"
+  },
+  "input_checksums": {
+    "candidate_map": "e8b70cfa323339282f2dae754322a3a5922624f022aed4ed5c544dfded29bfcb",
+    "orthogroup_map": "b79d8ec085e9b8844dea7c7c10dc4c8d6072d54c709c9cbab0286fa374585ade",
+    "biogrid": "1f62b9061672b2469bdac27a53802f27b06f1c52f8008241b741f470933683d9",
+    "go_gaf": "f8bcc1189790786e409c0e97a45f4b13a5bb3bbde7c78759cdad43a0754b36e9",
+    "go_obo": "603aad928540361f8949798d454baaaa604d928a22bc3994093dd09e11925285",
+    "biological_evidence": "48fb521121109508d8ea7c5c1261dd3c77b2ff94009e27e8177aa7404fa5da94"
+  },
+  "output_dir": "runs/example",
+  "parameters": {
+    "expected_candidates": 6,
+    "community_seeds": 20,
+    "community_resolution": 1.0,
+    "consensus_threshold": 0.5,
+    "consensus_repeats": 20,
+    "resolution_sweep": "0.75,1.0,1.25",
+    "hub_quantile": 0.95,
+    "perturbation_replicates": 20,
+    "edge_retention": 0.9,
+    "robust_fraction": 0.9,
+    "random_seed": 20260821,
+    "nematode_species_threshold": 10,
+    "focal_genes": ["CAND_A"]
+  }
+}

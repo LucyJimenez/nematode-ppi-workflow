@@ -1,0 +1,4 @@
+Resolution	Seed_runs	Community_count_min	Community_count_median	Community_count_max	Modularity_mean	Pairwise_ARI_mean	Consensus_communities	Consensus_modularity_on_primary_graph	Consensus_deterministic
+0.75	20	3	4.0	4	0.2880193905817174	0.7980484580936698	3	0.30747922437673125	True
+1.0	20	3	3.0	3	0.30747922437673125	1.0	3	0.30747922437673125	True
+1.25	20	3	4.0	4	0.29875346260387803	0.8625255718802305	4	0.2950138504155124	True

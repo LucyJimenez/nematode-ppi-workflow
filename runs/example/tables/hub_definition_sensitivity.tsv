@@ -1,0 +1,6 @@
+Analysis	Decision	Degree_threshold	Hub_count	Overlap_with_primary_p95	Jaccard_with_primary_p95
+degree_threshold	degree_p90	4.0	4	1	0.25
+degree_threshold	degree_p95	4.899999999999999	1	1	1.0
+degree_threshold	degree_p97.5	5.449999999999999	1	1	1.0
+degree_threshold	degree_p99	5.780000000000001	1	1	1.0
+edge_type	physical_only_LCC	4.899999999999999	1	1	1.0

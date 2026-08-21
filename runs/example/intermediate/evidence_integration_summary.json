@@ -1,0 +1,8 @@
+{
+  "biological_rule": "mapped candidate and robust hub with lethal support, conservation at or above the configured nematode-species threshold, zero current C. elegans paralogs, and no retrieved human evidence",
+  "biologically_prioritized_candidates": 1,
+  "candidate_hubs_with_complete_evidence": 1,
+  "hub_rows": 1,
+  "mapped_candidate_hubs": 1,
+  "nematode_species_threshold_excluding_reference": 10
+}

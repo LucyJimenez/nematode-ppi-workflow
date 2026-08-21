@@ -1,0 +1,14 @@
+{
+  "candidate_accession_or_isoform_rows": 6,
+  "candidate_rows_in_selected_records": 6,
+  "candidate_wbgenes_in_selected_records": 6,
+  "recovered_reference_orthogroups_available": 6,
+  "recovered_reference_orthogroups_linked": 6,
+  "selected_genetic_records": 1,
+  "selected_physical_records": 19,
+  "selected_records": 20,
+  "selected_records_before_self_removal": 21,
+  "self_interactions_removed": 1,
+  "unique_candidate_wbgene_ids_after_identifier_collapse": 6,
+  "upstream_selected_orthogroups": 6
+}

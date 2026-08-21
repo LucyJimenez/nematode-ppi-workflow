@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this workflow, cite the repository and the exact Git commit."
+title: "Nematode candidate PPI workflow"
+type: software
+authors:
+  - family-names: "Jiménez González"
+    given-names: "Lucy Johana"
+repository-code: "https://github.com/LucyJimenez/nematode-ppi-workflow"
+abstract: "A reproducible workflow for constructing, testing, and biologically interpreting C. elegans-referenced interaction networks from conserved nematode candidates."
+keywords:
+  - protein-protein interaction network
+  - nematode
+  - Caenorhabditis elegans
+  - BioGRID
+  - community detection
+  - candidate prioritization

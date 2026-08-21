@@ -1,0 +1,6 @@
+column	required	description
+Orthogroup_ID	recommended	Stable identifier for the upstream-selected orthogroup
+Entry	yes	UniProt accession or isoform record supplied for the C. elegans representative
+WBGeneID	yes	C. elegans WBGene identifier
+Gene Names	yes	Space-delimited gene symbols or names used for representative matching
+GeneID	yes	Entrez Gene identifier used for BioGRID selection

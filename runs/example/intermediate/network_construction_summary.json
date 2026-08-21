@@ -1,0 +1,21 @@
+{
+  "candidate_rows_retained_primary_lcc": 6,
+  "candidate_wbgenes_retained_primary_lcc": 6,
+  "connected_components_before_lcc": 1,
+  "genetic_only_unique_edges": 1,
+  "genetic_record_percentage": 5.0,
+  "genetic_records_in_primary_lcc": 1,
+  "input_orthogroups": 6,
+  "nodes_before_lcc": 12,
+  "physical_and_genetic_unique_edges": 0,
+  "physical_only_sensitivity_nodes": 12,
+  "physical_only_sensitivity_unique_edges": 18,
+  "physical_only_unique_edges": 18,
+  "physical_record_percentage": 95.0,
+  "physical_records_in_primary_lcc": 19,
+  "primary_lcc_nodes": 12,
+  "primary_lcc_records": 20,
+  "primary_lcc_unique_edges": 19,
+  "selected_records_after_self_removal": 20,
+  "unique_edges_before_lcc": 19
+}

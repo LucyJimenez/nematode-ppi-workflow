@@ -1,0 +1,33 @@
+{
+  "resources": [
+    {
+      "name": "BioGRID C. elegans organism file",
+      "url": "https://downloads.thebiogrid.org/Download/BioGRID/Release-Archive/BIOGRID-5.0.250/BIOGRID-ORGANISM-5.0.250.tab3.zip",
+      "archive": "zip",
+      "member_basename": "BIOGRID-ORGANISM-Caenorhabditis_elegans-5.0.250.tab3.txt",
+      "output": "BIOGRID-ORGANISM-Caenorhabditis_elegans-5.0.250.tab3.txt",
+      "sha256": "af830a114f3de5ea83ed94095b80c51d23d5c578023d01983f4ebc991d148bb3"
+    },
+    {
+      "name": "Gene Ontology basic ontology",
+      "url": "https://release.geneontology.org/2025-10-10/ontology/go-basic.obo",
+      "archive": "none",
+      "output": "go-basic.obo",
+      "sha256": "4e3ce039a6ad3d45e2752097625330152cc8ae97d35d824c7fcb0735b45d0fc3"
+    },
+    {
+      "name": "WormBase GO annotations",
+      "url": "https://release.geneontology.org/2025-10-10/annotations/wb.gaf.gz",
+      "archive": "gzip",
+      "output": "wb.gaf",
+      "sha256": "435a0aa03af90692d8bd74038fd9a28cf05bbc48d14287505b60aac664b83dbc"
+    },
+    {
+      "name": "Bgee C. elegans expression calls",
+      "url": "https://www.bgee.org/ftp/pub/current/download/calls/expr_calls/Caenorhabditis_elegans_expr_advanced_all_conditions.tsv.gz",
+      "archive": "none",
+      "output": "Caenorhabditis_elegans_expr_advanced_all_conditions.tsv.gz",
+      "sha256": "9f74e33967b5fa41897caaedd159af8c8aae4fdc31e53d1f332ed81f482e10d5"
+    }
+  ]
+}

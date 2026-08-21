@@ -1,0 +1,7 @@
+Orthogroup_ID,C_elegans_representative,Recovered_gene_identifier,Mapped_WBGeneID,Mapped_UniProt_accessions,Mapping_status,Candidate_match_count
+OGEX001,CAND_A,WBGeneEX001,WBGeneEX001,EXA001,unique_link,1
+OGEX002,CAND_B,WBGeneEX002,WBGeneEX002,EXA002,unique_link,1
+OGEX003,CAND_C,WBGeneEX003,WBGeneEX003,EXA003,unique_link,1
+OGEX004,CAND_D,WBGeneEX004,WBGeneEX004,EXA004,unique_link,1
+OGEX005,CAND_E,WBGeneEX005,WBGeneEX005,EXA005,unique_link,1
+OGEX006,CAND_F,WBGeneEX006,WBGeneEX006,EXA006,unique_link,1

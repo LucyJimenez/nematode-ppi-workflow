@@ -1,0 +1,15 @@
+check	status	detail
+required:mixed_lcc_unique_edges.tsv	PASS	runs/example/tables/mixed_lcc_unique_edges.tsv
+required:physical_only_lcc_unique_edges.tsv	PASS	runs/example/tables/physical_only_lcc_unique_edges.tsv
+required:centrality_table.tsv	PASS	runs/example/tables/centrality_table.tsv
+required:community_assignment.tsv	PASS	runs/example/tables/community_assignment.tsv
+required:degree_p95_hubs.tsv	PASS	runs/example/tables/degree_p95_hubs.tsv
+required:prioritized_candidates.tsv	PASS	runs/example/tables/prioritized_candidates.tsv
+required:network_construction_summary.json	PASS	runs/example/intermediate/network_construction_summary.json
+no_self_edges	PASS	primary network
+unique_undirected_edges	PASS	one row per node pair
+physical_subset	PASS	sensitivity network
+node_count	PASS	centrality rows equal primary nodes
+community_coverage	PASS	all nodes assigned
+hub_rule	PASS	reported hubs meet threshold
+biological_rule	PASS	all final candidates satisfy every configured criterion

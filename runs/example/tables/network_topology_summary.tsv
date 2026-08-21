@@ -1,0 +1,2 @@
+nodes	edges	connected	density	average_degree	average_clustering	transitivity	diameter	average_shortest_path_length	pagerank_alpha
+12	19	True	0.2878787878787879	3.1666666666666665	0.3305555555555556	0.30612244897959184	4	2.0757575757575757	0.85

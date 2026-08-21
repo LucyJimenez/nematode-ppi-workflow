@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.matplotlib/
+.matplotlib-cache/
+config/*.local.json
+data/private/
+runs/*/
+!runs/example/
+!runs/example/**
+*.log

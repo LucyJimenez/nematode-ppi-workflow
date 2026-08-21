@@ -1,0 +1,9 @@
+column	required	description
+Gene_Symbol	yes	C. elegans gene symbol
+WBGeneID	yes	Stable WBGene identifier; at most one row per identifier
+Observed_lethal_support	yes	True, false, or missing according to dated phenotype evidence
+Nematode_species_count_excluding_reference	yes	Number of non-C. elegans nematode species represented in the supplied orthology evidence
+C_elegans_paralog_count	yes	Number of current C. elegans paralogs in the supplied source
+Human_evidence_detected	yes	True if any prespecified human orthology or similarity evidence was detected
+Independent_functional_validation	yes	True only when an independently cited study supports the candidate
+Evidence_sources	yes	Semicolon-delimited source, release, endpoint, or citation identifiers

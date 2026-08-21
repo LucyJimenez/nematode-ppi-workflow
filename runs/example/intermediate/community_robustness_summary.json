@@ -1,0 +1,33 @@
+{
+  "consensus_communities": 3,
+  "consensus_graph_edges": 21,
+  "consensus_modularity": 0.30747922437673125,
+  "consensus_partition_deterministic": true,
+  "consensus_repeats": 20,
+  "consensus_threshold": 0.5,
+  "leiden_community_count_range": [
+    3,
+    3
+  ],
+  "leiden_median_ari_vs_louvain_consensus": 1.0,
+  "mean_pairwise_ari_all_runs": 1.0,
+  "median_ari_vs_consensus": 1.0,
+  "medoid_mean_pairwise_ari": 1.0,
+  "medoid_seed": 0,
+  "physical_only_sensitivity": {
+    "ARI_vs_mixed_consensus_on_shared_nodes": 0.3550488599348534,
+    "consensus_communities": 3,
+    "consensus_deterministic": true,
+    "consensus_modularity": 0.3225308641975308,
+    "consensus_repeats": 20,
+    "edges": 18,
+    "nodes": 12,
+    "seed_community_count_max": 3,
+    "seed_community_count_min": 3
+  },
+  "resolution": 1.0,
+  "seed_community_count_max": 3,
+  "seed_community_count_median": 3.0,
+  "seed_community_count_min": 3,
+  "seed_range": "0-19"
+}

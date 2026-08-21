@@ -1,0 +1,9 @@
+resource	version_or_date	local_filename	sha256	redistributed	retrieval_or_source
+Candidate representatives	project snapshot 2026-08-05	all_ids.txt	b722a09f3b4c9f3aa439f11c886a1eae801ab6b1cf007b6497e0aee10adb37d7	no	Provided by the upstream comparative-genomics project; authorization required
+C. elegans representative mapping	project snapshot 2026-08-05	orthogroup_celegans_representatives.csv	4df1b17e50691cf749e6573d3faaf2b6b7e64f62f7d75f9514b496137de8bade	no	Derived by the upstream comparative-genomics project; authorization required
+BioGRID C. elegans organism file	5.0.250	BIOGRID-ORGANISM-Caenorhabditis_elegans-5.0.250.tab3.txt	af830a114f3de5ea83ed94095b80c51d23d5c578023d01983f4ebc991d148bb3	no	https://downloads.thebiogrid.org/BioGRID/Release-Archive/BIOGRID-5.0.250/
+Gene Ontology annotations	GAF 2.2 generated 2025-10-11	wb.gaf	435a0aa03af90692d8bd74038fd9a28cf05bbc48d14287505b60aac664b83dbc	no	https://release.geneontology.org/
+Gene Ontology basic ontology	2025-10-10	go-basic.obo	4e3ce039a6ad3d45e2752097625330152cc8ae97d35d824c7fcb0735b45d0fc3	no	https://release.geneontology.org/2025-10-10/ontology/go-basic.obo
+WormBase phenotype and homology responses	2026-08-05 response snapshot	per-gene JSON	per-response checksums retained locally	no	https://rest.wormbase.org/rest/widget/gene
+OrthoDB gene-search responses	v12.2; accessed 2026-08-05	per-accession JSON	per-response checksums retained locally	no	https://data.orthodb.org/current/genesearch
+Bgee C. elegans expression calls	server Last-Modified 2024-05-17; downloaded 2026-08-05	Caenorhabditis_elegans_expr_advanced_all_conditions.tsv.gz	9f74e33967b5fa41897caaedd159af8c8aae4fdc31e53d1f332ed81f482e10d5	no	https://www.bgee.org/ftp/pub/current/download/calls/expr_calls/Caenorhabditis_elegans_expr_advanced_all_conditions.tsv.gz

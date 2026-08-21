@@ -1,0 +1,18 @@
+{
+  "experimental_systems_tested": 4,
+  "focal_candidates_that_are_hubs": 1,
+  "mapped_candidate_hubs": 1,
+  "mixed_physical_hub_overlap": 1,
+  "perturbation_replicates": 20,
+  "perturbation_threshold_range": [
+    4.0,
+    4.899999999999999
+  ],
+  "physical_only_hubs": 1,
+  "primary_degree_p95_threshold": 4.899999999999999,
+  "primary_hubs": 1,
+  "publications_tested": 20,
+  "robust_hubs": 1,
+  "spearman_degree_supporting_records": 0.9461818401135296,
+  "spearman_degree_unique_publications": 0.9461818401135296
+}

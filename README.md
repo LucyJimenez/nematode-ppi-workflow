@@ -93,6 +93,7 @@ data/example/   Redistributable synthetic test data
 docs/           Method, provenance, availability, and output documentation
 environment/    Python dependency specifications
 reference/      Input schemas and reference-resource manifest
+results/thesis/ Candidate-retention table from the final thesis analysis
 runs/example/   Expected example outputs
 scripts/        Numbered analysis stages and entry points
 tests/          Automated checks
@@ -104,7 +105,9 @@ Copy `config/example.json` to a run-specific configuration, point each input fie
 
 ## Data availability and provenance
 
-The public repository contains code, documentation, schemas, a source manifest, and a synthetic example. Candidate lists and collaborator-provided mapping files are not distributed without explicit authorization. Public database snapshots should be obtained from the named providers at the releases recorded in [the reference manifest](reference/reference_input_manifest.tsv); local copies are verified by SHA-256 before a scientific run. Detailed decisions are in [data availability](docs/DATA_AVAILABILITY.md) and [data provenance](docs/DATA_PROVENANCE.md).
+The [thesis candidate-retention table](results/thesis/candidate-retention/candidate_retention_status.tsv) reports retention for all 165 input UniProt accession or isoform records in the final thesis PPI analysis. It covers the primary mixed-evidence and physical-only largest connected components. See the [dataset description](results/thesis/candidate-retention/README.md) for provenance, column definitions and citation guidance.
+
+The repository also contains code, documentation, input schemas, a source manifest and a separate synthetic example. The underlying collaborative input files and complete scientific database snapshots are excluded from the deposit. Materials specific to the derived manuscript remain private until the paper is published. Obtain public reference files from the providers and verify the checksums in [the reference manifest](reference/reference_input_manifest.tsv). See [data availability](docs/DATA_AVAILABILITY.md) and [data provenance](docs/DATA_PROVENANCE.md).
 
 ## Reuse status
 

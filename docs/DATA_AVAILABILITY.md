@@ -1,6 +1,8 @@
 # Data availability and redistribution
 
-The repository contains a synthetic example and input schemas. Scientific inputs are not bundled unless both redistribution rights and contributor authorization are documented.
+The [candidate-retention TSV](../results/thesis/candidate-retention/candidate_retention_status.tsv) is available for consultation and citation as a standalone output of the final thesis analysis. It contains all 165 input accession or isoform records and their retention status. The thesis author has authorised public deposit of this specific table, including the identifiers and recovered orthogroup links it contains. The [dataset description](../results/thesis/candidate-retention/README.md) defines the columns and records the file checksum.
+
+This permission applies to the thesis TSV. It does not extend to separate collaborative inputs, mapping files, or full database snapshots. The derived manuscript and its accompanying tables, figures and supplements are kept private until publication. The repository provides a separate synthetic example for testing the workflow.
 
 | Resource | Public-use basis | Repository treatment |
 |---|---|---|
